@@ -2,6 +2,15 @@
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
         <url>
+        <loc>https://bagvaults.com/blog/chloe-edith-medium-shoulder-bag-black-calfskin</loc>
+        <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+                <image:image>
+            <image:loc>https://bagvaults.com/images/uploaded/chloe-edith-medium-shoulder-bag-black-calfskin.jpg</image:loc>
+        </image:image>
+            </url>
+        <url>
         <loc>https://bagvaults.com/blog/baggance-chloe-cylinder-charm-barrel-bag-seo-blog</loc>
         <lastmod>2026-11-17T06:50:44+00:00</lastmod>
         <changefreq>weekly</changefreq>
