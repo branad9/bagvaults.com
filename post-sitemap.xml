@@ -2,6 +2,24 @@
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
         <url>
+        <loc>https://bagvaults.com/blog/loewe-flamenco-medium-clutch-bag-warm-tan-nappa-leather-gold-hardware</loc>
+        <lastmod>2026-12-22T23:47:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+                <image:image>
+            <image:loc>https://bagvaults.com/images/uploaded/loewe-flamenco-medium-clutch-warm-tan-nappa.jpg</image:loc>
+        </image:image>
+            </url>
+        <url>
+        <loc>https://bagvaults.com/blog/loewe-amazona-23-medium-top-handle-bag-in-mustard-yellow-suede</loc>
+        <lastmod>2026-12-22T18:13:45+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+                <image:image>
+            <image:loc>https://bagvaults.com/images/uploaded/loewe-amazona-23-mustard-yellow-suede.jpg</image:loc>
+        </image:image>
+            </url>
+        <url>
         <loc>https://bagvaults.com/blog/goyard-artois-pm-tote-bag-red-goyardine-canvas-leather-trim</loc>
         <lastmod>2026-12-17T00:05:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
