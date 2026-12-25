@@ -36,8 +36,10 @@
     <!-- Google Fonts: Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
-        body {
+        html, body {
             font-family: 'Inter', sans-serif;
+            overflow-x: clip;
+            max-width: 100%;
         }
 
         .glass {
@@ -62,6 +64,13 @@
         font-size: 1.0625rem;
         font-weight: 400;
         line-height: 1.85;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+    .blog-body-dynamic table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
     }
     .dark .blog-body-dynamic {
         color: #d1d5db;
@@ -225,20 +234,20 @@
     <!-- Reading Progress Bar (Global) -->
     <div class="fixed top-0 left-0 h-1.5 bg-gradient-to-r from-purple-600 to-indigo-500 z-[1001] w-0 transition-all duration-150" id="reading-progress"></div>
 
-    <header class="fixed top-0 left-0 w-full z-[1000]">
+    <header class="fixed top-0 left-0 right-0 w-full z-[1000]">
     <!-- Main Navbar -->
-    <div class="px-4 py-6 md:px-12 md:py-8 lg:px-20 max-w-fh mx-auto">
+    <div class="px-3 py-4 sm:px-6 sm:py-6 md:px-12 md:py-8 lg:px-20 max-w-[1400px] mx-auto">
         <div
-            class="glass dark:bg-gray-900/90 border border-white/40 dark:border-gray-800/50 rounded-[2.5rem] px-6 md:px-10 py-4 shadow-[0_20px_50px_rgba(0,0,0,0.1)] relative z-[1001]">
+            class="glass dark:bg-gray-900/90 border border-white/40 dark:border-gray-800/50 rounded-[2rem] sm:rounded-[2.5rem] px-4 sm:px-6 md:px-10 py-3 sm:py-4 shadow-[0_20px_50px_rgba(0,0,0,0.1)] relative z-[1001]">
             <div class="flex justify-between items-center h-12">
                 <!-- Logo -->
-                <a href="https://bagvaults.com" class="flex items-center space-x-3 group cursor-pointer">
+                <a href="https://bagvaults.com" class="flex items-center space-x-2.5 sm:space-x-3 group cursor-pointer shrink-0">
                     <div
-                        class="w-10 h-10 bg-gray-900 dark:bg-white rounded-2xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
-                        <span class="text-white dark:text-gray-900 font-black italic text-xl font-display">B</span>
+                        class="w-9 h-9 sm:w-10 sm:h-10 bg-gray-900 dark:bg-white rounded-2xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
+                        <span class="text-white dark:text-gray-900 font-black italic text-lg sm:text-xl font-display">B</span>
                     </div>
                     <span
-                        class="text-xl font-black tracking-tighter text-gray-900 dark:text-white uppercase italic font-display">Bag Vaults</span>
+                        class="text-lg sm:text-xl font-black tracking-tighter text-gray-900 dark:text-white uppercase italic font-display whitespace-nowrap">Bag Vaults</span>
                 </a>
 
                 <!-- Desktop Nav -->
@@ -335,8 +344,8 @@
     }
 </script>
 
-    <main>
-            <div class="overflow-x-hidden">
+    <main class="w-full overflow-x-clip">
+            <div class="overflow-x-clip">
         <!-- Article Hero: Cinematic Cover -->
         <article class="bg-white dark:bg-gray-950">
             <header class="relative pt-32 pb-16 lg:pt-44 lg:pb-20 min-h-[68vh] flex items-end">
@@ -385,7 +394,7 @@
 
                     <!-- Title -->
                     <h1
-                        class="text-3xl sm:text-5xl lg:text-[3.75rem] font-black text-gray-900 dark:text-white leading-[1.05] tracking-tight mb-8 italic uppercase font-display drop-shadow-sm"
+                        class="text-3xl sm:text-5xl lg:text-[3.75rem] font-black text-gray-900 dark:text-white leading-[1.05] tracking-tight mb-8 italic uppercase font-display drop-shadow-sm break-words"
                         data-aos="fade-up" data-aos-delay="200">
                         The Quiet Luxury Movement How Minimalist Monogram Free Crossbody Bags Became India&#039;s Ultimate Understated Status Symbol
                     </h1>
@@ -567,9 +576,9 @@
     </div>
     </main>
 
-    <footer class="bg-white dark:bg-gray-950 pt-32 pb-16 text-gray-900 dark:text-white border-t border-gray-100 dark:border-gray-900 mt-24">
+    <footer class="bg-white dark:bg-gray-950 pt-20 md:pt-32 pb-16 text-gray-900 dark:text-white border-t border-gray-100 dark:border-gray-900 mt-24 overflow-x-clip">
     <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-20 pb-20 border-b border-gray-100 dark:border-gray-900 mb-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-16 lg:gap-20 pb-20 border-b border-gray-100 dark:border-gray-900 mb-12">
             <div class="col-span-1 md:col-span-1">
                 <div class="flex items-center space-x-3 mb-8">
                     <div class="w-10 h-10 bg-gray-950 dark:bg-white rounded-xl flex items-center justify-center transform hover:rotate-12 transition-transform duration-300">
